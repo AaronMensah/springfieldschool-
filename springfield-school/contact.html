@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Contact — Springfield School</title>
+  <link rel="icon" type="image/png" href="/images/WhatsApp Image 2024-08-28 at 12.25.42_793b8a89.jpg">
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <img src="/images/springfield-logo.svg" alt="Springfield School Logo" />
+        <span>Springfield School</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="academics.html">Academics</a>
+        <a href="admission.html">Admission</a>
+        <a href="contact.html">Contact</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="events.html">Events</a>
+      </nav>
+      <div>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">🌙 Dark</button>
+        <button class="hamburger" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+    <div class="container mobile-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="academics.html">Academics</a>
+      <a href="admission.html">Admission</a>
+      <a href="contact.html">Contact</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="events.html">Events</a>
+    </div>
+  </header>
+  <section class="hero" style="min-height:320px;height:40vh;">
+    <div class="slide show">
+      <img src="/images/images.jfif" alt="Contact banner" />
+    </div>
+    <div class="hero-overlay container">
+      <div>
+        <h1>Contact Us</h1>
+        <p>We’d love to hear from you.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="grid" style="grid-template-columns:2fr 1fr">
+        <div>
+          <form name="contact" method="POST" data-netlify="true">
+            <label for="name">Your Name *</label>
+            <input id="name" name="name" required />
+            <label for="email">Your Email *</label>
+            <input id="email" name="email" type="email" required />
+            <label for="message">Message *</label>
+            <textarea id="message" name="message" required></textarea>
+            <div class="actions">
+              <button class="button" type="submit">Send Message</button>
+            </div>
+          </form>
+        </div>
+        <div class="card">
+          <h3>School Info</h3>
+          <p>Address: P. O. BOX 225LG-lagon- Accra</p>
+          <p>Phone: +233 24 123 4567</p>
+          <p>Email: info@springfieldschool.edu</p>
+          <p>Hours: Mon–Fri, 8:00–16:00</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container meta">
+      <p>© 
+        <span id="year">
+
+      </span> Springfield School. All rights reserved.
+    </p>
+      <p>Follow us: <a href="#">Facebook</a> · <a href="#">Twitter</a> · <a href="#">Instagram</a></p>
+    </div>
+  </footer>
+  <script src="/js/script.js"></script>
+
+</body>
+</html>

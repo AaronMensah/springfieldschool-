@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Admission — Springfield School</title>
+  <link rel="icon" type="image/png" href="/images/WhatsApp Image 2024-08-28 at 12.25.42_793b8a89.jpg">
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+
+  <header class="header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <img src="/images/springfield-logo.svg" alt="Springfield School Logo" />
+        <span>Springfield School</span>
+      </a>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="academics.html">Academics</a>
+        <a href="admission.html">Admission</a>
+        <a href="contact.html">Contact</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="events.html">Events</a>
+      </nav>
+      <div>
+        <button id="theme-toggle" class="theme-toggle" aria-label="Toggle theme">🌙 Dark</button>
+        <button class="hamburger" aria-label="Open menu">☰</button>
+      </div>
+    </div>
+    <div class="container mobile-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="academics.html">Academics</a>
+      <a href="admission.html">Admission</a>
+      <a href="contact.html">Contact</a>
+      <a href="gallery.html">Gallery</a>
+      <a href="events.html">Events</a>
+    </div>
+  </header>
+  <section class="hero" style="min-height:320px;height:40vh;">
+    <div class="slide show">
+      <img src="/images/myLogoMaker-2.png" alt="Admission banner" />
+    </div>
+    <div class="hero-overlay container">
+      <div>
+        <h1>Admission</h1>
+        <p>Join our community of learners.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="card">
+        <h3>How to Apply</h3>
+        <ol style="margin-left:18px">
+          <li>Complete the application form.</li>
+          <li>Provide prior report cards and birth certificate.</li>
+          <li>Attend placement assessment (where applicable).</li>
+          <li>Parent/guardian interview.</li>
+        </ol>
+      </div>
+
+      <h3 style="margin:18px 0 8px;">Quick Application</h3>
+      <form name="apply" method="POST" data-netlify="true">
+        <label for="childName">Child’s Full Name *</label>
+        <input id="childName" name="childName" required />
+
+        <label for="stage">Applying for *</label>
+        <select id="stage" name="stage" required>
+          <option value="">Choose Stage</option>
+          <option>Early Years</option>
+          <option>Primary</option>
+          <option>Junior High / High School</option>
+        </select>
+
+        <label for="parentName">Parent/Guardian Name *</label>
+        <input id="parentName" name="parentName" required />
+
+        <label for="email/contact">Email/Contact</label>
+        <input id="email/contact" name="email/contact" type="email/contact" required />
+
+        <div class="actions">
+          <button class="button" type="submit">Submit Application</button>
+          <a class="button alt" class="download-btn" href="" download>Download Prospectus</a>
+        </div>
+
+        
+
+
+
+
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container meta">
+      <p>© <span id="year"></span> Springfield School. All rights reserved.</p>
+      <p>Follow us: <a href="#">Facebook</a> · <a href="#">Twitter</a> · <a href="">Instagram</a></p>
+    </div>
+  </footer>
+  <script src="/js/script.js"></script>
+
+</body>
+</html>
